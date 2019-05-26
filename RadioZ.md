@@ -1,7 +1,7 @@
 ## RadioZ: internet radio and Google AI in an old wooden radio case 
 ## (- PYTHON project -)
 
-<a href=https://github.com/zoleeee/RadioZ/blob/master/1_final_look.jpg ><img src=https://github.com/zoleeee/RadioZ/blob/master/1_final_look.jpg width=50%></a>
+<a href=https://github.com/ZoltanSzeleczki/RadioZ/blob/master/1_final_look.jpg ><img src=https://github.com/ZoltanSzeleczki/RadioZ/blob/master/1_final_look.jpg width=50%></a>
 
 ### # Intro:
 
@@ -113,5 +113,3 @@ used libraries:
 - RPi.GPIO
 - lcddriver
 - i2c_lib
-
-
