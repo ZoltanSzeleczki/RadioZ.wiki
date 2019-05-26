@@ -50,7 +50,7 @@ I've built that circuit (not exactly the same becuase I did not get that type of
 
 - Audio
   as RPi has PCM audio output only and I wanted better sound I have ordered an USB audio card form Ali. 
-  It was a good idea because it is turned out that Google Assistand and Internet radio cannot use the same output. So I configured the radio to use the USB card and Google Ai to use internal audio (PCM) which has reasonable sound quality for human :) voice.
+  It was a good idea because it is turned out that Google Assistant and Internet radio cannot use the same output. So I configured the radio to use the USB card and Google AI to use internal audio (PCM) which has reasonable sound quality for human :) voice.
 
 - LCD screen
  it was much simpler than I thought. It is also came from Ali. To be simpler I ordered one with I2C panel because RPi supports I2C communication standard. It means by using an I2C library in PYTHON I can write ASCII characters on the screen and as it is a serial communication standard it uses only 3 wires.
@@ -62,10 +62,11 @@ It is a simple headset mic placed between the 2 speakers in hole. I have soldere
 it is also from Ali, a simple wifi stick which is supported by Raspbian
 
 ### # Software:
-The OS is Raspbian. I use it because it has the largest knowledge base on the net and I wanted to run Google assistant on the RPi and this OS was supporded by Google. (https://www.novaspirit.com/2017/05/23/voice-activated-google-assistant-raspberry-pi/)
-(Currently I don't use Google AI because the google software seems buggy on raspberry and sometimes it suddenly hangs.)
-When raspbian is started radio program starts automatically.
-I wrote it in python because it was the most logical. It has I2C library, has GPIO library, it was already used for Google AI and so on.
+The OS is Raspbian. I use it because it has the largest knowledge base on the net and I wanted to run Google assistant on the RPi and this OS was supporded by Google. (https://www.novaspirit.com/2017/05/23/voice-activated-google-assistant-raspberry-pi/) 
+Currently I don't use Google AI yet because the Google software seems buggy on Raspberry and sometimes it suddenly hangs. Some months later I will try to upgrade it and - if it is stable - modify the radio program to turn Google AI on and off by Play/Stop button. When Radio is stopped Google AI and a blue LED will be activated. All HW/SW components are ready to work this way.
+
+When raspbian is started radio program (Python) starts automatically.
+I wrote it in python because it was the most logical. It has I2C library, has GPIO library, it was already installed for Google AI and so on.
 
 Features of the radio software:
 
