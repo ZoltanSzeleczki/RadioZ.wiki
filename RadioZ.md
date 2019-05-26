@@ -52,7 +52,7 @@ I've built that circuit (not exactly the same becuase I did not get that type of
   as RPi has PCM audio output only and I wanted better sound I have ordered an USB audio card form Ali. 
   It was a good idea because it is turned out that Google Assistand and Internet radio cannot use the same output. So I configured the radio to use the USB card and Google Ai to use internal audio (PCM) which has reasonable sound quality for human :) voice.
 
--LCD screen
+- LCD screen
  it was much simpler than I thought. It is also came from Ali. To be simpler I ordered one with I2C panel because RPi supports I2C communication standard. It means by using an I2C library in PYTHON I can write ASCII characters on the screen and as it is a serial communication standard it uses only 3 wires.
 
 - Microphone for Google AI
