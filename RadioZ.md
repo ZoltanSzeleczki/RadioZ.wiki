@@ -1,6 +1,7 @@
 ## RadioZ: internet radio and Google AI in an old wooden radio case 
 (PYTHON project)
-![|512x384,20%](https://github.com/zoleeee/RadioZ/blob/master/1_final_look.jpg)
+
+<a href=https://github.com/zoleeee/RadioZ/blob/master/1_final_look.jpg ><img src=https://github.com/zoleeee/RadioZ/blob/master/1_final_look.jpg width=50%></a>
 
 ### # Intro:
 
