@@ -66,6 +66,7 @@ The OS is Raspbian. I use it because it has the largest knowledge base on the ne
 (Currently I don't use Google AI because the google software seems buggy on raspberry and sometimes it suddenly hangs.)
 When raspbian is started radio program starts automatically.
 I wrote it in python because it was the most logical. It has I2C library, has GPIO library, it was already used for Google AI and so on.
+
 Features of the radio software:
 
  * The radio checks internet connection (checkNet.py) and radio program will start only if internet connection is available. Otherwise "No Internet" message is shown.
