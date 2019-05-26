@@ -12,7 +12,7 @@ I always wanted to build an internet radio which is a real product like other co
 - some years ago I have modded my wifi router and used it as an internet radio for a while (Openwrt,MPD,audio card on usb port) but it was a very simple and useless solution becuse the router was on a fixed place in my house and it was clear after some time that a normal person will never listen radio in the staircase...
 
 
-Planning & procurement:
+### # Planning & procurement:
 - it must look cool :)
   I love old radios. In the century XX, after the 2nd world war radios were built in wooden cases, and due to vacuum tube technology they were huge. (and beautiful :) )
 So I started to looking for an old radio which I could use. I found that due to their price I will have to choose a model that was popular. I found an old ORION AR301 ( http://www.radiomuseum.hu/orionar301.html ) on jofogas.hu (hungarian ebay) but an unwaited thing happened. When I plugged it to the wall plug It worked!!! I was not able to hurt it. I had to find another one: an empty wooden radio case. Fortunately I found another wooden case after some search (probably this type http://www.radiomuseum.hu/orion228.html)  but it had to be cleaned from an ugly dark red painting. Originally those radios were only lacquered. I forgot to take a "before" photo but you can see in the gallery what I had to do with it to make it look better.
@@ -34,7 +34,7 @@ So I started to looking for an old radio which I could use. I found that due to 
 
 
 
-Hardware tasks:
+### # Hardware tasks:
 - I want to control it by knobs, I want to "tune" it like a real radio.
  I searched some radio projects on the net and found that the tuning knob could be a rotary encoder.
  it is usually used in consumer electroincs as a volume adjust knob. It gives signals about that if it is turned and the direction.
@@ -61,7 +61,7 @@ It is a simple headset mic placed between the 2 speakers in hole. I have soldere
 - wifi
 it is also from Ali, a simple wifi stick which is supported by Raspbian
 
-- Software tasks:
+### # Software:
 The OS is Raspbian. I use it because it has the largest knowledge base on the net and I wanted to run Google assistant on the RPi and this OS was supporded by Google. (https://www.novaspirit.com/2017/05/23/voice-activated-google-assistant-raspberry-pi/)
 (Currently I don't use Google AI because the google software seems buggy on raspberry and sometimes it suddenly hangs.)
 When raspbian is started radio program starts automatically.
@@ -109,8 +109,8 @@ The radio can be turned off by pressing On/off button.
 
 used libraries:
 - rotary encoder: https://bobrathbone.com/raspberrypi/packages/pi_rotary.tar.gz  ( It did not handle buttons so I had to extend it)
-- GPIO
-- LCD lcddriver.py
-- I2C i2c_lib.py
+- RPi.GPIO
+- lcddriver
+- i2c_lib
 
 
