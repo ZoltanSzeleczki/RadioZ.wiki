@@ -96,7 +96,7 @@ Radio_Blu_Monopoli;http://79.8.96.3:9000
 Radio Cubana;http://listen.radionomy.com/radio-cubana?type=.mp3/;stream.mp3
 1.FM - blues;http://185.33.21.112:80/blues_128 
 
-When the radio is turned on the program compares the content of stationlist.csv file on VFAT partition to the stored copy of stationlist.csv on linux partition. (rfshstations.py) The new station list will be used only for the radio if it is correct. Validation tries to add stream URL-s to MPC playlist and if it is not possible for any reason an error message will warn the user of the radio to fix the file. 
+When the radio is turned on the program compares the content of stationlist.csv file on FAT partition to the stored copy of stationlist.csv on linux partition. (rfshstations.py) The new station list will be used only for the radio if it is correct. Validation tries to add stream URL-s to MPC playlist and if it is not possible for any reason an error message will warn the user of the radio to fix the file. 
 
 If the new file is correct the station list file will be copied to the linux partition and it will be used in the future.
 If the stations are succesfully updated a message informs the user about it.
