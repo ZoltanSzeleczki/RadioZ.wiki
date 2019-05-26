@@ -9,11 +9,11 @@ I always wanted to build an internet radio which is a real product like other co
 
 
 ### # Concept:
-- some years ago I have modded my wifi router and used it as an internet radio for a while (Openwrt,MPD,audio card on usb port) but it was a very simple and useless solution becuse the router was on a fixed place in my house and it was clear after some time that a normal person will never listen radio in the staircase...
+- some years ago I have modded my wifi router and used it as an internet radio for a while (Openwrt,MPD,audio card on USB port) but it was a very simple and useless solution because the router was on a fixed place in my house and it was clear after some time that a normal person will never listen radio in the staircase...
 
 
 ### # Planning & procurement:
-- it must look cool :)
+- it must look good :)
   I love old radios. In the century XX, after the 2nd world war radios were built in wooden cases, and due to vacuum tube technology they were huge. (and beautiful :) )
 So I started to looking for an old radio which I could use. I found that due to their price I will have to choose a model that was popular. I found an old ORION AR301 ( http://www.radiomuseum.hu/orionar301.html ) on jofogas.hu (hungarian ebay) but an unwaited thing happened. When I plugged it to the wall plug It worked!!! I was not able to hurt it. I had to find another one: an empty wooden radio case. Fortunately I found another wooden case after some search (probably this type http://www.radiomuseum.hu/orion228.html)  but it had to be cleaned from an ugly dark red painting. Originally those radios were only lacquered. I forgot to take a "before" photo but you can see in the gallery what I had to do with it to make it look better.
 
